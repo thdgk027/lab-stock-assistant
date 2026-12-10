@@ -1,0 +1,22 @@
+{
+  "precursor": "TMA",
+  "canister_id": "TMA-001",
+  "canister_volume_cc": 100,
+  "fill_mass_g": 50,
+  "recipe_id": "TMA_BASE",
+  "tma_pulse_s": 0.3,
+  "purge_after_tma_s": 20,
+  "h2o_pulse_s": 0.3,
+  "purge_after_h2o_s": 20,
+  "tma_cooler_c": 10,
+  "h2o_cooler_c": 10,
+  "deposition_temperature_c": 150,
+  "initial_cycles": 1860,
+  "replacement_cycles": 13700,
+  "weekly_cycles": 390,
+  "lead_time_days": 28,
+  "buffer_days": 7,
+  "supplier": "레이크머티리얼즈",
+  "order_item": "TMA 50 g 충진",
+  "data_basis": "과제 시연용 가정"
+}

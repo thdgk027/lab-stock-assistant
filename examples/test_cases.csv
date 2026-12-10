@@ -1,0 +1,9 @@
+case,action,input,id,confirmation,expected
+1,record,오늘 TMA 기본 레시피로 200사이클 했어.,TEST-001,예,total 2060 on fresh sheet
+2,duplicate,오늘 TMA 기본 레시피로 200사이클 했어.,TEST-001,,no second row
+3,record,오늘 TMA 기본 레시피로 150사이클 했어.,TEST-002,예,total 2210
+4,record,오늘 TMA 기본 레시피로 100사이클 했어.,TEST-003,예,total 2310
+5,missing_cycles,오늘 TMA 기본 레시피로 실험했어.,,,no write
+6,cancel,오늘 TMA 기본 레시피로 50사이클 했어.,TEST-004,아니오,no write
+7,demo,11749,,,no alert or write
+8,demo,11750,,예,alert and AI draft; no sheet write
