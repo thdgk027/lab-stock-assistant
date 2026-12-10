@@ -99,12 +99,5 @@ Gemini에는 입력 실험 문장과 추출 지시가 전달됩니다. 메일 �
 - Democratization / Personalization: 연구실별 초기 누적량·교체 기준·납기 설정을 바탕으로 판단합니다. 현재 검증 범위는 TMA 기본 레시피입니다.
 - Automation: 자연어 기록의 정보 추출, 누적 cycle 계산, 주문 시점 안내 및 메일 초안 작성을 연결합니다.
 
-## 제출 전 확인
 
-- 본인 템플릿 GitHub 저장소에 main.ipynb, lab_stock.py, requirements.txt, README.md, examples/, test_offline.py를 올립니다.
-- 교수님 템플릿의 .gitignore는 유지합니다. 인증 파일·API 키를 업로드하지 않습니다.
-- 아래 작성자 정보를 채우고 3~5분 실제 실행 영상을 만듭니다. 영상 구성은 VIDEO_GUIDE.md를 참고하세요.
-- 저장소를 Public으로 전환하고 시크릿 창에서 첫 화면 주소가 열리는지 확인합니다.
-- 코드 형식 제출물은 ZIP 자체가 아니라 본인 GitHub 저장소 첫 화면 주소입니다.
-
-작성자: <학번> 최송하
+작성자: 2026010494 최송하
